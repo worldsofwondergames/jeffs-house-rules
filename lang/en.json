@@ -1,0 +1,14 @@
+{
+    "JEFFS_HOUSE_RULES": {
+        "Settings": {
+            "Title": "Jeff's House Rules",
+            "MenuName": "House Rules Configuration",
+            "MenuLabel": "Configure House Rules",
+            "MenuHint": "Configure optional house rules for your game.",
+            "AddCRToInitiative": {
+                "Name": "Add CR to NPC Initiative",
+                "Hint": "When enabled, a monster/NPC's Challenge Rating (CR) will be added to their initiative roll."
+            }
+        }
+    }
+}
